@@ -1,0 +1,5 @@
+__pycache__/
+.venev
+instance/
+.DS_Store
+.vscode
